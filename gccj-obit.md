@@ -1,4 +1,4 @@
 ---
 title: Finney County Obituaries
-redirect_to: https://www.citizenjournal.us/finney-county-obituaries-121/
+redirect_to: https://www.citizenjournal.us/finney-county-obituaries-122/
 ---
