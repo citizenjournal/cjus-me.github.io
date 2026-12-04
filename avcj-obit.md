@@ -1,4 +1,4 @@
 ---
 title: Ark Valley Obituaries
-redirect_to: https://www.citizenjournal.us/ark-valley-obituaries-135/
+redirect_to: https://www.citizenjournal.us/ark-valley-obituaries-136/
 ---
